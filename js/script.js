@@ -1,4 +1,4 @@
-/* Codsetu - main script (vanilla JavaScript, no libraries) */
+/* DigitalNaath - main script (vanilla JavaScript, no libraries) */
 
 
 
@@ -961,7 +961,7 @@ document.addEventListener("DOMContentLoaded", () => {
           status.classList.remove("form-status--success");
           status.replaceChildren();
           const whatsapp = document.createElement("a");
-          whatsapp.href = "https://wa.me/919354141385?text=" + encodeURIComponent("Hi CodSetu IT Solution, I'd like to know about your services.");
+          whatsapp.href = "https://wa.me/919354141385?text=" + encodeURIComponent("Hi DigitalNaath IT Solution, I'd like to know about your services.");
           whatsapp.target = "_blank";
           whatsapp.rel = "noopener";
           whatsapp.textContent = "WhatsApp";

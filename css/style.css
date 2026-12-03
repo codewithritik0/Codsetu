@@ -1,4 +1,4 @@
-/* Codsetu - main stylesheet. Change brand colors in :root */
+/* DigitalNaath - main stylesheet. Change brand colors in :root */
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400&display=swap");
 
 :root {
@@ -272,14 +272,14 @@ header {
 
     .navbar>.container>.navbar-brand img {
         display: block;
-        width: 175px;
+        width: 200px;
         height: auto
     }
 }
 
 @media (max-width: 575.98px) {
     .navbar>.container>.navbar-brand img {
-        width: 160px;
+        width: 180px;
     }
 }
 
@@ -2590,8 +2590,16 @@ body.consultation-popup-open {
 }
 
 .navbar-brand img {
-    aspect-ratio: 1784 / 882;
     object-fit: contain;
+    height: auto;
+}
+
+header .navbar-brand img {
+    aspect-ratio: 1501 / 373;
+}
+
+.site-footer .navbar-brand img {
+    aspect-ratio: 1548 / 641;
 }
 
 .nav-link {
