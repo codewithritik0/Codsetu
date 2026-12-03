@@ -963,6 +963,14 @@ header {
 
 
 
+.col-lg-4 > .card-c > .icon-box + h2,
+.col-lg-4 > .card-c > .icon-box + h3 {
+
+    font-weight: 700
+}
+
+
+
 .icon-box,
 
 .step-icon {
@@ -1607,7 +1615,27 @@ body.consultation-popup-open {
 
 .site-footer .navbar-brand {
 
+    display: inline-block;
+
+    margin: 0;
+
+    padding: 0;
+
+    line-height: 0;
+
+    vertical-align: top;
+
     color: #fff
+}
+
+
+
+.site-footer .navbar-brand picture,
+.site-footer .navbar-brand img {
+
+    display: block;
+
+    vertical-align: top
 }
 
 .site-footer .navbar-brand span,
@@ -2599,6 +2627,8 @@ header .navbar-brand img {
 }
 
 .site-footer .navbar-brand img {
+    display: block;
+    vertical-align: top;
     aspect-ratio: 1548 / 641;
 }
 
