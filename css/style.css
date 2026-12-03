@@ -969,6 +969,15 @@ header {
     font-weight: 700
 }
 
+.col-lg-7 > .card-c > h2.h3 {
+
+    font-family: 'Poppins', sans-serif;
+
+    font-weight: 700;
+
+    color: var(--dark)
+}
+
 
 
 .icon-box,
