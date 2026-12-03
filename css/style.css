@@ -2482,7 +2482,7 @@ body.consultation-popup-open {
 }
 
 .service-faq details[open] summary::after {
-    content: "ΓÇô";
+    content: "\2212";
 }
 
 .service-faq p {
