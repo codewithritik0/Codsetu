@@ -1608,7 +1608,7 @@ body.consultation-popup-open {
 
     color: #CBD5E1;
 
-    padding: 64px 0 24px
+    padding: 36px 0 24px
 }
 
 
@@ -1636,6 +1636,42 @@ body.consultation-popup-open {
     display: block;
 
     vertical-align: top
+}
+
+
+
+@media (min-width: 992px) {
+
+    .site-footer .row {
+
+        display: grid;
+
+        grid-template-columns: minmax(16rem, 22rem) max-content max-content max-content;
+
+        align-items: start;
+
+        justify-content: space-between;
+
+        column-gap: 2.5rem;
+
+        width: 100%;
+
+        margin: 0
+    }
+
+
+
+    .site-footer .row > [class*="col"] {
+
+        width: auto;
+
+        max-width: none;
+
+        padding: 0;
+
+        margin: 0
+    }
+
 }
 
 .site-footer .navbar-brand span,
@@ -2624,6 +2660,8 @@ body.consultation-popup-open {
 
 header .navbar-brand img {
     aspect-ratio: 1501 / 373;
+    /* The trishul occupies the top of the asset, so the wordmark sits below the image box center. */
+    transform: translateY(-15%);
 }
 
 .site-footer .navbar-brand img {
