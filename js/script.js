@@ -946,7 +946,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         const data = Object.fromEntries(new FormData(form));
 
-        const endpoint = "https://script.google.com/macros/s/AKfycbyUc1XfhFD2_DxP9E1xEyESgm-HOFSlIs04u8GcLAQSZaCbCWinOvYjBei3rJCwBSC33Q/exec";
+        const endpoint = "https://script.google.com/macros/s/AKfycbwLMJzLtgi13aqzSLkInOLm0NYwWY2Ys6_sand6qCe80iy3odYexKtsS7efU_C1xaGuQw/exec";
 
         if (status) {
           status.textContent = "Sending your enquiry...";
