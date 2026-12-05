@@ -320,7 +320,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
 
-    const popupSessionKey = "codsetu_popup_shown";
+    const popupSessionKey = "digitalnaath_popup_shown";
 
     const popupWasShown = () => {
       try {
